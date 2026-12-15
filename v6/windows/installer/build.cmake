@@ -45,7 +45,7 @@ endif()
 set(crt_files concrt140.dll msvcp140.dll msvcp140_1.dll msvcp140_2.dll
   msvcp140_atomic_wait.dll msvcp140_codecvt_ids.dll vcruntime140.dll vcruntime140_1.dll
   vcruntime140_threads.dll vccorlib140.dll)
-set(assets CONSOLE-CATALOG-NOTICES.txt WEBVIEW2-LICENSE.txt WEBVIEW2-NOTICE.txt PAIRING-LICENSES.txt
+set(assets SAVEBORNE-NOTICES.txt CONSOLE-CATALOG-NOTICES.txt WEBVIEW2-LICENSE.txt WEBVIEW2-NOTICE.txt PAIRING-LICENSES.txt
   WINDOWS-APP-SDK-LICENSE.txt WINDOWS-APP-SDK-NOTICE.txt)
 set(PROGRAM_COMPONENTS "")
 set(ASSET_COMPONENTS "")
@@ -90,7 +90,7 @@ foreach(group programs crt_files assets)
 endforeach()
 file(MAKE_DIRECTORY "${OUTPUT_DIR}")
 set(msi "${OUTPUT_DIR}/Saveborne-${INSTALLER_VERSION}-x64.msi")
-string(UUID PRODUCT_CODE NAMESPACE "B88C3C2A-B9D5-419A-9680-8A4F78D10308" NAME "product/${INSTALLER_VERSION}/x64" TYPE SHA1 UPPER)
+string(UUID PRODUCT_CODE NAMESPACE "B88C3C2A-B9D5-419A-9680-8A4F78D10308" NAME "product/public/${INSTALLER_VERSION}/x64" TYPE SHA1 UPPER)
 xml_escape("${msi}" MSI_FILE_XML)
 configure_file("${CMAKE_CURRENT_LIST_DIR}/Package.wxs.in" "${OUTPUT_DIR}/Package.wxs" @ONLY)
 configure_file("${CMAKE_CURRENT_LIST_DIR}/Bundle.wxs.in" "${OUTPUT_DIR}/Bundle.wxs" @ONLY)

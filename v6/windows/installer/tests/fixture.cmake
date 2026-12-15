@@ -24,7 +24,7 @@ foreach(name concrt140.dll msvcp140.dll msvcp140_1.dll msvcp140_2.dll
   vcruntime140_threads.dll vccorlib140.dll)
   file(WRITE "${CRT_DIR}/${name}" "synthetic CRT fixture; never loaded\n")
 endforeach()
-foreach(name CONSOLE-CATALOG-NOTICES.txt WEBVIEW2-LICENSE.txt WEBVIEW2-NOTICE.txt PAIRING-LICENSES.txt)
+foreach(name SAVEBORNE-NOTICES.txt CONSOLE-CATALOG-NOTICES.txt WEBVIEW2-LICENSE.txt WEBVIEW2-NOTICE.txt PAIRING-LICENSES.txt)
   file(WRITE "${APP_DIR}/assets/${name}" "synthetic resource fixture\n")
 endforeach()
 foreach(name license.txt NOTICE.txt)

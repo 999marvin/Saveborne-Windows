@@ -63,6 +63,7 @@ if(NOT WIN32 OR NOT MSVC)
     message(FATAL_ERROR "The V6 Windows prototype requires Windows and the MSVC toolchain.")
 endif()
 
+add_compile_definitions(WINRT_NO_SOURCE_LOCATION)
 find_program(CARGO_EXECUTABLE cargo REQUIRED)
 set(CORE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../core")
 set(CARGO_TARGET_DIR "${CMAKE_CURRENT_BINARY_DIR}/cargo")

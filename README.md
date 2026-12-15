@@ -35,7 +35,7 @@ Pairing does not install games, transfer ROMs or sign another device into Google
 
 ## Public preview
 
-This repository starts with a source release. The public updater checks [GitHub Releases](https://github.com/999marvin/Saveborne-Windows/releases) without a GitHub token. Only compatible Windows installer assets are offered. Older private builds use a different update feed.
+The [0.6.125 Windows preview](https://github.com/999marvin/Saveborne-Windows/releases/tag/v0.6.125-preview) is an unsigned x64 installer. For Google Drive, [supply your own desktop app registration](BUILD.md#google-drive). If you already use a private build, install the private 0.6.125 update and open Saveborne once on each device. Wait for a newer public version before switching installers. The public updater checks [GitHub Releases](https://github.com/999marvin/Saveborne-Windows/releases) without a GitHub token. Only compatible Windows installer assets are offered. Older private builds use a different update feed.
 
 Game covers, WiiTDB and PlayStation catalog snapshots, account details and Google application credentials are excluded. [Local catalog imports](BUILD.md#optional-title-catalogs) are supported.
 
