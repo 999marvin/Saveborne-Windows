@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.enc binary
+*.ico binary
+v6/windows/assets/*.txt -text

@@ -1,0 +1,25 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal"
+     xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util">
+  <Bundle Name="Saveborne Preview" Manufacturer="Saveborne" Version="@INSTALLER_VERSION@"
+          UpgradeCode="DE593902-AD4E-467B-99AA-974253EE92DA">
+    <BootstrapperApplication>
+      <bal:WixStandardBootstrapperApplication Theme="hyperlinkLicense" LicenseUrl="" ShowVersion="yes" SuppressOptionsUI="yes" />
+    </BootstrapperApplication>
+    <bal:Condition Message="Saveborne requires Windows 11 on an x64 computer."
+        Condition="NativeMachine = 34404 AND VersionNT64 &gt;= v10.0 AND WindowsBuildNumber &gt;= 22000" />
+    <util:RegistrySearch Id="WebViewMachine" Variable="WebViewMachineVersion" Root="HKLM"
+       Key="SOFTWARE\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Value="pv" Result="value" Bitness="always32" />
+    <util:RegistrySearch Id="WebViewUser" Variable="WebViewUserVersion" Root="HKCU"
+       Key="SOFTWARE\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Value="pv" Result="value" Bitness="always32" />
+    <Chain>
+      <!-- Microsoft handles already-installed packages. Never force-close apps,
+           provision other users, or uninstall a shared Microsoft runtime. -->
+      <ExePackage Id="WindowsAppRuntime" SourceFile="@RUNTIME_INSTALLER_XML@" PerMachine="no"
+          Permanent="yes" Vital="yes" DetectCondition="0" InstallArguments="--quiet" />
+      <ExePackage Id="WebViewRuntime" SourceFile="@WEBVIEW_INSTALLER_XML@" PerMachine="no"
+          Permanent="yes" Vital="yes" InstallArguments="/silent /install"
+          DetectCondition="WebViewMachineVersion &gt; v0.0.0.0 OR WebViewUserVersion &gt; v0.0.0.0" />
+      <MsiPackage Id="Saveborne" SourceFile="@MSI_FILE_XML@" Vital="yes" Visible="no" />
+    </Chain>
+  </Bundle>
+</Wix>

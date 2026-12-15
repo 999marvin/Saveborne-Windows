@@ -1,0 +1,15 @@
+/v6/core/target/
+/build/
+/dist/
+/v6/windows/build/
+/v6/windows/out/
+.vs/
+*.user
+*.pdb
+*.wixpdb
+*.msi
+*.exe
+*.dmp
+*.log
+Saveborne.Google.json
+.env

@@ -1,0 +1,43 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Saveborne Preview" Manufacturer="Saveborne" Version="@INSTALLER_VERSION@"
+           UpgradeCode="B88C3C2A-B9D5-419A-9680-8A4F78D10308" ProductCode="@PRODUCT_CODE@" Scope="perUser" Language="1033">
+    <MajorUpgrade DowngradeErrorMessage="A newer Saveborne version is installed. Your saves and backups were kept."
+                  Schedule="afterInstallInitialize" />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+    <Property Id="MSIRESTARTMANAGERCONTROL" Value="DisableShutdown" />
+    <Property Id="REBOOT" Value="ReallySuppress" />
+    <Property Id="ARPCOMMENTS" Value="Native Windows game-save backups and synchronization. Saves, backups and recovery keys are retained when uninstalling." />
+    <Property Id="SAVEBORNE_WINDOWS_BUILD">
+      <RegistrySearch Id="WindowsBuild" Root="HKLM" Key="SOFTWARE\Microsoft\Windows NT\CurrentVersion"
+                      Name="CurrentBuildNumber" Type="raw" Bitness="always64" />
+    </Property>
+    <Launch Condition="Installed OR (VersionNT64 AND SAVEBORNE_WINDOWS_BUILD &gt;= 22000)"
+            Message="Saveborne requires Windows 11 on an x64 computer." />
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="ProgramsFolder" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Saveborne">
+          @PROGRAM_COMPONENTS@
+          <Directory Id="AssetsFolder" Name="assets">@ASSET_COMPONENTS@</Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="SaveborneMenuFolder" Name="Saveborne">
+        <Component Id="StartMenu" Guid="*">
+          <Shortcut Id="SaveborneShortcut" Name="Saveborne" Target="[INSTALLFOLDER]Saveborne.exe"
+                    WorkingDirectory="INSTALLFOLDER" Description="Protect and synchronize your game saves" />
+          <RemoveFolder Id="RemoveSaveborneMenu" On="uninstall" />
+          <RemoveFolder Id="RemoveSaveborneAssets" Directory="AssetsFolder" On="uninstall" />
+          <RemoveFolder Id="RemoveSaveborneProgram" Directory="INSTALLFOLDER" On="uninstall" />
+          <RemoveFolder Id="RemoveEmptyUserPrograms" Directory="ProgramsFolder" On="uninstall" />
+          <RegistryValue Root="HKCU" Key="Software\Saveborne\Installer" Name="InstallPath"
+                         Type="string" Value="[INSTALLFOLDER]" KeyPath="yes" />
+        </Component>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="Application" Title="Saveborne" Level="1" AllowAbsent="no">
+      @COMPONENT_REFS@
+      <ComponentRef Id="StartMenu" />
+    </Feature>
+  </Package>
+</Wix>

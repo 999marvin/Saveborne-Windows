@@ -1,0 +1,9 @@
+{
+  "config_version": 5,
+  "custom_targets": [
+    {"id":"custom:fixture-card","name":"Fixture β — Memory card","emulator":"PCSX2","kind":"FILE","path":"C:/SaveborneFixtureNotReal/card.ps2"},
+    {"id":"custom:fixture-save","name":"Fixture α — Adventure","emulator":"mGBA","kind":"FILE","path":"C:/SaveborneFixtureNotReal/adventure.sav"},
+    {"id":"custom:fixture-disabled","name":"Fixture γ — Disabled","emulator":"Other engine","kind":"DIR","path":"C:/SaveborneFixtureNotReal/disabled"}
+  ],
+  "enabled_targets": {"custom:fixture-disabled":false}
+}

@@ -1,0 +1,311 @@
+{
+  "roots": {
+    "melonds": [
+      "melonds"
+    ],
+    "mgba": [
+      "mgba"
+    ],
+    "duckstation": [
+      "duckstation"
+    ],
+    "pcsx2": [
+      "pcsx2"
+    ],
+    "retroarch": [
+      "retroarch"
+    ],
+    "rmg": [
+      "rmg"
+    ],
+    "ppsspp": [
+      "ppsspp"
+    ],
+    "rpcs3": [
+      "rpcs3"
+    ],
+    "vita3k": [
+      "vita3k"
+    ],
+    "dolphin": [
+      "dolphin"
+    ],
+    "primehack": [
+      "primehack"
+    ],
+    "azahar": [
+      "azahar"
+    ],
+    "citra": [
+      "citra"
+    ],
+    "ryujinx": [
+      "ryujinx"
+    ],
+    "yuzu": [
+      "yuzu"
+    ],
+    "suyu": [
+      "suyu"
+    ],
+    "xenia": [
+      "xenia"
+    ],
+    "mame": [
+      "mame"
+    ],
+    "scummvm": [
+      "scummvm"
+    ],
+    "xemu-hdd": [
+      "xemu-hdd"
+    ],
+    "xemu-eeprom": [
+      "xemu-eeprom"
+    ]
+  },
+  "files": {
+    "melonds/Example_Save.sav": "66697874757265",
+    "mgba/Example_Save.sav": "66697874757265",
+    "duckstation/Example_Save.mcd": "66697874757265",
+    "pcsx2/Example_Save.ps2": "66697874757265",
+    "retroarch/Example_Save.srm": "66697874757265",
+    "rmg/Example_Save.eep": "66697874757265",
+    "dolphin/Wii/title/00010000/524d4350/data/save.dat": "66697874757265",
+    "primehack/Wii/title/00010000/524d4350/data/save.dat": "66697874757265",
+    "dolphin/GC/USA/Card A/Game.gci": "66697874757265",
+    "dolphin/GC/MemoryCardA.raw": "66697874757265",
+    "ppsspp/TITLE01/PARAM.SFO": "0050534601010000240000002a00000001000000000004021a0000001a000000000000005449544c4500707073737070204d6574616461746120e697a5e69cace8aa9e00",
+    "rpcs3/TITLE01/PARAM.SFO": "0050534601010000240000002a00000001000000000004021900000019000000000000005449544c45007270637333204d6574616461746120e697a5e69cace8aa9e00",
+    "vita3k/TITLE01/PARAM.SFO": "0050534601010000240000002a00000001000000000004021a0000001a000000000000005449544c450076697461336b204d6574616461746120e697a5e69cace8aa9e00",
+    "azahar/profile/identity/title/00040000/12345678/data/save.dat": "66697874757265",
+    "citra/profile/identity/title/00040000/12345678/data/save.dat": "66697874757265",
+    "ryujinx/opaque/content.dat": "66697874757265",
+    "yuzu/opaque/content.dat": "66697874757265",
+    "suyu/opaque/content.dat": "66697874757265",
+    "xenia/opaque/content.dat": "66697874757265",
+    "mame/arcade/nvram": "66697874757265",
+    "mame/game.nv": "66697874757265",
+    "scummvm/monkey.001": "66697874757265",
+    "xemu-hdd": "66697874757265",
+    "xemu-eeprom": "66697874757265"
+  },
+  "expected": [
+    {
+      "id": "azahar:0004000012345678",
+      "name": "Nintendo 3DS • 0004000012345678",
+      "emulator": "Azahar",
+      "path": "azahar/profile/identity/title/00040000/12345678/data",
+      "kind": "DIR",
+      "title_id": "0004000012345678",
+      "enabled": true
+    },
+    {
+      "id": "citra:0004000012345678",
+      "name": "Nintendo 3DS • 0004000012345678",
+      "emulator": "Citra",
+      "path": "citra/profile/identity/title/00040000/12345678/data",
+      "kind": "DIR",
+      "title_id": "0004000012345678",
+      "enabled": true
+    },
+    {
+      "id": "dolphin-gc:MemoryCardA.raw",
+      "name": "MemoryCardA",
+      "emulator": "Dolphin GameCube",
+      "path": "dolphin/GC/MemoryCardA.raw",
+      "kind": "FILE",
+      "title_id": "MemoryCardA.raw",
+      "enabled": true
+    },
+    {
+      "id": "dolphin-gc:USA/Card A",
+      "name": "USA/Card A",
+      "emulator": "Dolphin GameCube",
+      "path": "dolphin/GC/USA/Card A",
+      "kind": "DIR",
+      "title_id": "USA/Card A",
+      "enabled": true
+    },
+    {
+      "id": "dolphin-wii:00010000524D4350",
+      "name": "Wii title 00010000524D4350",
+      "emulator": "Dolphin Wii",
+      "path": "dolphin/Wii/title/00010000/524d4350/data",
+      "kind": "DIR",
+      "title_id": "00010000524D4350",
+      "enabled": true
+    },
+    {
+      "id": "duckstation:Example_Save.mcd",
+      "name": "Example Save",
+      "emulator": "DuckStation",
+      "path": "duckstation/Example_Save.mcd",
+      "kind": "FILE",
+      "title_id": "Example_Save.mcd",
+      "enabled": true
+    },
+    {
+      "id": "mame:arcade",
+      "name": "arcade",
+      "emulator": "MAME",
+      "path": "mame/arcade",
+      "kind": "DIR",
+      "title_id": "arcade",
+      "enabled": true
+    },
+    {
+      "id": "mame:game.nv",
+      "name": "game",
+      "emulator": "MAME",
+      "path": "mame/game.nv",
+      "kind": "FILE",
+      "title_id": "game.nv",
+      "enabled": true
+    },
+    {
+      "id": "melonds:Example_Save.sav",
+      "name": "Example Save",
+      "emulator": "melonDS",
+      "path": "melonds/Example_Save.sav",
+      "kind": "FILE",
+      "title_id": "Example_Save.sav",
+      "enabled": true
+    },
+    {
+      "id": "mgba:Example_Save.sav",
+      "name": "Example Save",
+      "emulator": "mGBA",
+      "path": "mgba/Example_Save.sav",
+      "kind": "FILE",
+      "title_id": "Example_Save.sav",
+      "enabled": true
+    },
+    {
+      "id": "pcsx2:Example_Save.ps2",
+      "name": "Example Save",
+      "emulator": "PCSX2",
+      "path": "pcsx2/Example_Save.ps2",
+      "kind": "FILE",
+      "title_id": "Example_Save.ps2",
+      "enabled": true
+    },
+    {
+      "id": "ppsspp:TITLE01",
+      "name": "ppsspp Metadata 日本語",
+      "emulator": "PPSSPP",
+      "path": "ppsspp/TITLE01",
+      "kind": "DIR",
+      "title_id": "TITLE01",
+      "enabled": true
+    },
+    {
+      "id": "primehack:00010000524D4350",
+      "name": "Wii title 00010000524D4350",
+      "emulator": "PrimeHack",
+      "path": "primehack/Wii/title/00010000/524d4350/data",
+      "kind": "DIR",
+      "title_id": "00010000524D4350",
+      "enabled": true
+    },
+    {
+      "id": "retroarch:Example_Save.srm",
+      "name": "Example Save",
+      "emulator": "RetroArch",
+      "path": "retroarch/Example_Save.srm",
+      "kind": "FILE",
+      "title_id": "Example_Save.srm",
+      "enabled": true
+    },
+    {
+      "id": "rmg:Example_Save.eep",
+      "name": "Example Save",
+      "emulator": "RMG",
+      "path": "rmg/Example_Save.eep",
+      "kind": "FILE",
+      "title_id": "Example_Save.eep",
+      "enabled": true
+    },
+    {
+      "id": "rpcs3:TITLE01",
+      "name": "rpcs3 Metadata 日本語",
+      "emulator": "RPCS3",
+      "path": "rpcs3/TITLE01",
+      "kind": "DIR",
+      "title_id": "TITLE01",
+      "enabled": true
+    },
+    {
+      "id": "ryujinx:user-save-store",
+      "name": "Ryujinx user save store",
+      "emulator": "Ryujinx",
+      "path": "ryujinx",
+      "kind": "DIR",
+      "title_id": "user-save-store",
+      "enabled": true
+    },
+    {
+      "id": "scummvm:monkey.001",
+      "name": "monkey",
+      "emulator": "ScummVM",
+      "path": "scummvm/monkey.001",
+      "kind": "FILE",
+      "title_id": "monkey.001",
+      "enabled": true
+    },
+    {
+      "id": "suyu:user-save-store",
+      "name": "Suyu user save store",
+      "emulator": "Suyu",
+      "path": "suyu",
+      "kind": "DIR",
+      "title_id": "user-save-store",
+      "enabled": true
+    },
+    {
+      "id": "vita3k:TITLE01",
+      "name": "vita3k Metadata 日本語",
+      "emulator": "Vita3K",
+      "path": "vita3k/TITLE01",
+      "kind": "DIR",
+      "title_id": "TITLE01",
+      "enabled": true
+    },
+    {
+      "id": "xemu:eeprom",
+      "name": "xemu EEPROM",
+      "emulator": "xemu",
+      "path": "xemu-eeprom",
+      "kind": "FILE",
+      "title_id": "xemu-eeprom",
+      "enabled": false
+    },
+    {
+      "id": "xemu:hdd",
+      "name": "xemu Xbox HDD",
+      "emulator": "xemu",
+      "path": "xemu-hdd",
+      "kind": "FILE",
+      "title_id": "xemu-hdd",
+      "enabled": false
+    },
+    {
+      "id": "xenia:content-store",
+      "name": "Xenia content/save store (experimental)",
+      "emulator": "Xenia",
+      "path": "xenia",
+      "kind": "DIR",
+      "title_id": "content-store",
+      "enabled": false
+    },
+    {
+      "id": "yuzu:user-save-store",
+      "name": "Yuzu user save store",
+      "emulator": "Yuzu",
+      "path": "yuzu",
+      "kind": "DIR",
+      "title_id": "user-save-store",
+      "enabled": true
+    }
+  ]
+}

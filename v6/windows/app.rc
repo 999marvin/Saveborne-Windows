@@ -1,0 +1,2 @@
+#include "app_resources.h"
+IDI_SAVEBORNE ICON "assets/saveborne.ico"

@@ -1,0 +1,139 @@
+[
+  {
+    "key": "melonds",
+    "files": [
+      "Game_Name.SAV",
+      "nested/Second.Game.sav",
+      "unrelated.txt"
+    ],
+    "expected": [
+      {
+        "id": "melonds:Game_Name.SAV",
+        "name": "Game Name",
+        "emulator": "melonDS",
+        "kind": "FILE",
+        "enabled": true
+      },
+      {
+        "id": "melonds:nested/Second.Game.sav",
+        "name": "Second Game",
+        "emulator": "melonDS",
+        "kind": "FILE",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "key": "mgba",
+    "files": [
+      "Game_Name.SAV",
+      "nested/Second.Game.sav",
+      "unrelated.txt"
+    ],
+    "expected": [
+      {
+        "id": "mgba:Game_Name.SAV",
+        "name": "Game Name",
+        "emulator": "mGBA",
+        "kind": "FILE",
+        "enabled": true
+      },
+      {
+        "id": "mgba:nested/Second.Game.sav",
+        "name": "Second Game",
+        "emulator": "mGBA",
+        "kind": "FILE",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "key": "duckstation",
+    "files": [
+      "Game_Name.MCD",
+      "nested/Second.Game.mcd",
+      "unrelated.txt"
+    ],
+    "expected": [
+      {
+        "id": "duckstation:Game_Name.MCD",
+        "name": "Game Name",
+        "emulator": "DuckStation",
+        "kind": "FILE",
+        "enabled": true
+      },
+      {
+        "id": "duckstation:nested/Second.Game.mcd",
+        "name": "Second Game",
+        "emulator": "DuckStation",
+        "kind": "FILE",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "key": "pcsx2",
+    "files": [
+      "Game_Name.PS2",
+      "nested/Second.Game.ps2",
+      "unrelated.txt"
+    ],
+    "expected": [
+      {
+        "id": "pcsx2:Game_Name.PS2",
+        "name": "Game Name",
+        "emulator": "PCSX2",
+        "kind": "FILE",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "key": "retroarch",
+    "files": [
+      "Game_Name.SRM",
+      "nested/Second.Game.srm",
+      "unrelated.txt"
+    ],
+    "expected": [
+      {
+        "id": "retroarch:Game_Name.SRM",
+        "name": "Game Name",
+        "emulator": "RetroArch",
+        "kind": "FILE",
+        "enabled": true
+      },
+      {
+        "id": "retroarch:nested/Second.Game.srm",
+        "name": "Second Game",
+        "emulator": "RetroArch",
+        "kind": "FILE",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "key": "rmg",
+    "files": [
+      "Game_Name.EEP",
+      "nested/Second.Game.eep",
+      "unrelated.txt"
+    ],
+    "expected": [
+      {
+        "id": "rmg:Game_Name.EEP",
+        "name": "Game Name",
+        "emulator": "RMG",
+        "kind": "FILE",
+        "enabled": true
+      },
+      {
+        "id": "rmg:nested/Second.Game.eep",
+        "name": "Second Game",
+        "emulator": "RMG",
+        "kind": "FILE",
+        "enabled": true
+      }
+    ]
+  }
+]
